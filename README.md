@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/bexjeh/hundred-play-pitch-jam/rank.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
 [![reward](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/bexjeh/hundred-play-pitch-jam/reward.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd?utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
 
-The Wandering Ladle — a four-line game pitch for make.fun's The Hundred-Play Pitch Jam: run a soup cart through a different night market every evening and decode your regulars' hand gestures before their patience runs out. One original game, four lines (Name, Hook, Core loop, Why replay), 106 words.
+The Quiet Auction — a four-line game pitch for make.fun's The Hundred-Play Pitch Jam: bid on haunted objects at an auction where speaking wakes the lot, so every bid is a nod, a blink, or a finger held up one heartbeat too long. One original game in exactly four lines (Name, Hook, Core loop, Why replay), 115 words, 610 characters.
 
 ## Run it
 

@@ -1,11 +1,12 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const PITCH = `Name: The Wandering Ladle
-Hook: You run a soup cart that rolls into a different night market every evening, and every regular orders in hand gestures you have to decode before their patience runs out.
-Core loop: In the first thirty seconds you light the stove, read your first customer's gestures, and ladle the soup they actually meant before their patience runs out.
-Why replay: Every market shuffles its stalls, regulars, and gesture dialect, your recipe book keeps every dish you have ever guessed right, and each night hides one secret customer who pays in map fragments; collect all ten and the fabled Hundredth Market opens.`;
+const pitch = `The Quiet Auction
+You bid on haunted objects at an auction where speaking wakes the lot — speak and the ghost raises the price — so every bid is a nod, a blink, or a finger held up one heartbeat too long.
+A cursed violin slides onto the block, and you clock the rival bidders' tells, raise one finger to bid, and freeze before the gavel falls; win it and its ghost moves in with you.
+Each midnight unveils a fresh catalogue of haunted lots and ghosts with grudges still warm, while rival bidders shuffle their tells and your cabinet of won curiosities grows — outbid them all and the final gavel falls for you.
+`;
 
-const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
+const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "./output";
 mkdirSync(outDir, { recursive: true });
-writeFileSync(join(outDir, "entry.txt"), PITCH + "\n", "utf8");
+writeFileSync(join(outDir, "entry.txt"), pitch);
